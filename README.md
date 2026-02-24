@@ -144,7 +144,3 @@ Recommendations (rules-based engine)
 cd backend
 poetry run pytest
 ```
-
-## License
-
-Proprietary — CompanyInsights.AI
